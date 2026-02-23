@@ -1,0 +1,48 @@
+.consulting-section {
+  padding: 100px 0;
+  background-color: #f8f9fa;
+}
+
+/* LEFT CARD */
+.consulting-left {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("../assets/consulting-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.consulting-left h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.consulting-left p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* RIGHT POINTS */
+.consulting-points .point-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.consulting-points img {
+  width: 40px;
+  height: 40px;
+}
+
+.consulting-points p {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}

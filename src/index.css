@@ -1,0 +1,64 @@
+:root {
+  --hero-blue-1: #0f4fa0;
+  --hero-blue-2: #1e63b5;
+  --hero-padding: 48px;
+  --form-max-width: 380px;
+  --form-bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+body, html, #root { height: 100%; margin: 0; font-family: Inter, system-ui, Arial, sans-serif; }
+
+.app-root { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* NAV spacing */
+.navbar { z-index: 10; }
+
+/* HERO area */
+.hero-wrap {
+  background: linear-gradient(180deg, var(--hero-blue-1) 0%, var(--hero-blue-2) 70%);
+  padding: var(--hero-padding) 0;
+  color: white;
+}
+
+.hero-row {
+  min-height: calc(80vh - 70px); /* adjust if navbar height differs */
+}
+
+/* left text */
+.hero-left { max-width: 680px; }
+.hero-title { font-size: 2.4rem; font-weight: 700; margin-bottom: 1rem; }
+.hero-sub { font-size: 1.05rem; opacity: 0.95; margin-bottom: 1.5rem; }
+
+/* form column */
+.form-col { display:flex; justify-content:center; align-items:center; }
+
+/* inquiry card */
+.inquiry-card {
+  background: var(--form-bg);
+  color: #222;
+  border-radius: 6px;
+  width: 100%;
+  max-width: var(--form-max-width);
+  padding: 0;
+}
+
+/* card title spacing */
+.inquiry-card .card-title { font-weight: 700; font-size: 1.05rem; }
+
+/* inputs */
+.inquiry-card .form-control, .inquiry-card .form-select {
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+/* footer */
+footer { background: #f8f9fa; padding: 18px 0; text-align:center; margin-top:auto; }
+
+/* responsive: stack on small screens */
+@media (max-width: 991px) {
+  .hero-left { text-align:center; padding-bottom: 16px; }
+  .hero-title { font-size: 1.8rem; }
+  .inquiry-card { margin-top: 18px; }
+  .hero-row { min-height: auto; padding-bottom: 32px; }
+}
